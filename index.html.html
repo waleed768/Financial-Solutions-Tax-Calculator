@@ -1,0 +1,1534 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Financia Solutions — WHT Calculator System 2025–26</title>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+<style>
+/* ══════════════════════════════════════════════════════════════
+   FINANCIA SOLUTIONS — WHT CALCULATOR SYSTEM
+   Sky Blue Professional Fintech Theme
+   Pakistan Income Tax Ordinance 2001 — Tax Year 2025–26
+══════════════════════════════════════════════════════════════ */
+:root{
+  --s50:#f0f9ff;--s100:#e0f2fe;--s200:#bae6fd;--s300:#7dd3fc;
+  --s400:#38bdf8;--s500:#0ea5e9;--s600:#0284c7;--s700:#0369a1;
+  --s800:#075985;--s900:#0c4a6e;
+  --w:#fff;--g50:#f8fafc;--g100:#f1f5f9;--g200:#e2e8f0;
+  --g300:#cbd5e1;--g400:#94a3b8;--g500:#64748b;--g600:#475569;
+  --g700:#334155;--g800:#1e293b;--g900:#0f172a;
+  --grn:#22c55e;--grn-bg:rgba(34,197,94,.1);--grn-b:rgba(34,197,94,.25);
+  --red:#ef4444;--red-bg:rgba(239,68,68,.09);--red-b:rgba(239,68,68,.2);
+  --amb:#f59e0b;--amb-bg:rgba(245,158,11,.1);--amb-b:rgba(245,158,11,.25);
+  --prp:#8b5cf6;--prp-bg:rgba(139,92,246,.1);
+  --r-sm:6px;--r-md:10px;--r-lg:14px;--r-xl:20px;--r-2xl:28px;
+  --sh-sm:0 1px 4px rgba(0,0,0,.05);
+  --sh-md:0 4px 18px rgba(14,165,233,.12),0 2px 6px rgba(0,0,0,.06);
+  --sh-lg:0 10px 44px rgba(14,165,233,.16),0 4px 14px rgba(0,0,0,.08);
+  --sh-glow:0 0 0 3px rgba(14,165,233,.15);
+  --t:.22s cubic-bezier(.4,0,.2,1);
+}
+
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{
+  font-family:'Sora',sans-serif;
+  background:linear-gradient(155deg,#dff3ff 0%,#f0f9ff 30%,#e8f5fe 65%,#eef8ff 100%);
+  min-height:100vh;color:var(--g800);
+}
+
+/* ── SCROLLBAR ── */
+::-webkit-scrollbar{width:6px;height:6px;}
+::-webkit-scrollbar-track{background:var(--g100);}
+::-webkit-scrollbar-thumb{background:var(--s300);border-radius:100px;}
+
+/* ══════════ HEADER ══════════ */
+.header{
+  background:linear-gradient(135deg,var(--s900) 0%,var(--s800) 40%,var(--s700) 75%,var(--s600) 100%);
+  padding:0 0 0;overflow:hidden;position:relative;
+  box-shadow:0 6px 32px rgba(3,105,161,.35);
+}
+.header::before{
+  content:'';position:absolute;inset:0;
+  background:url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3z' fill='%23ffffff' fill-opacity='0.04'/%3E%3C/svg%3E");
+  pointer-events:none;
+}
+.header-wave{
+  position:absolute;bottom:-1px;left:0;right:0;height:30px;
+  background:linear-gradient(155deg,#dff3ff 0%,#f0f9ff 30%,#e8f5fe 65%,#eef8ff 100%);
+  clip-path:ellipse(55% 100% at 50% 100%);
+}
+.header-inner{
+  position:relative;z-index:1;max-width:1100px;
+  margin:auto;padding:36px 24px 52px;
+  display:flex;flex-direction:column;align-items:center;text-align:center;
+}
+.logo-row{display:flex;align-items:center;gap:14px;margin-bottom:24px;}
+.logo-icon{
+  width:52px;height:52px;border-radius:var(--r-lg);
+  background:rgba(255,255,255,.15);backdrop-filter:blur(8px);
+  border:1.5px solid rgba(255,255,255,.3);
+  display:flex;align-items:center;justify-content:center;
+  box-shadow:0 4px 18px rgba(0,0,0,.15);
+}
+.logo-icon svg{width:26px;height:26px;color:#fff;}
+.logo-info{}
+.logo-name{font-size:22px;font-weight:800;color:#fff;letter-spacing:-.03em;line-height:1.1;text-shadow:0 2px 8px rgba(0,0,0,.2);}
+.logo-tag{font-size:10px;font-weight:500;color:rgba(255,255,255,.6);letter-spacing:.08em;text-transform:uppercase;}
+
+.h-badge{
+  display:inline-flex;align-items:center;gap:7px;
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);
+  border-radius:100px;padding:5px 16px;font-size:10px;font-weight:600;
+  color:rgba(255,255,255,.9);letter-spacing:.08em;text-transform:uppercase;
+  margin-bottom:16px;backdrop-filter:blur(6px);
+}
+.h-badge-dot{width:7px;height:7px;background:var(--s300);border-radius:50%;box-shadow:0 0 8px var(--s300);}
+
+.header h1{
+  font-size:clamp(24px,4vw,40px);font-weight:800;color:#fff;
+  letter-spacing:-.03em;line-height:1.1;text-shadow:0 2px 14px rgba(0,0,0,.2);
+}
+.header h1 span{color:var(--s200);}
+.header-sub{color:rgba(255,255,255,.65);font-size:13px;margin-top:10px;line-height:1.7;}
+.header-pills{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-top:18px;}
+.h-pill{
+  display:flex;align-items:center;gap:5px;
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);
+  border-radius:100px;padding:5px 12px;font-size:11px;
+  color:rgba(255,255,255,.8);font-weight:500;backdrop-filter:blur(4px);
+}
+.h-pill svg{width:11px;height:11px;color:var(--s200);}
+
+/* ══════════ LAYOUT ══════════ */
+.app{max-width:1100px;margin:-14px auto 0;padding:0 16px 80px;position:relative;z-index:2;}
+.app-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:start;}
+@media(max-width:860px){.app-grid{grid-template-columns:1fr;}}
+
+/* ══════════ CARD ══════════ */
+.card{
+  background:var(--w);border-radius:var(--r-2xl);
+  box-shadow:var(--sh-lg);border:1px solid rgba(14,165,233,.1);
+  overflow:hidden;margin-bottom:22px;
+}
+.card-head{
+  display:flex;align-items:center;gap:13px;
+  padding:18px 24px 15px;border-bottom:1px solid var(--g100);
+  background:linear-gradient(90deg,var(--s50),var(--w));
+}
+.card-icon{
+  width:38px;height:38px;flex-shrink:0;
+  border-radius:var(--r-md);display:flex;align-items:center;justify-content:center;
+  box-shadow:0 3px 12px rgba(14,165,233,.3);
+}
+.card-icon svg{width:18px;height:18px;color:#fff;}
+.bg-sky{background:linear-gradient(135deg,var(--s500),var(--s700));}
+.bg-grn{background:linear-gradient(135deg,#22c55e,#15803d);}
+.bg-amb{background:linear-gradient(135deg,#f59e0b,#d97706);}
+.bg-prp{background:linear-gradient(135deg,#8b5cf6,#6d28d9);}
+.bg-red{background:linear-gradient(135deg,#ef4444,#dc2626);}
+.card-title{font-size:14px;font-weight:700;color:var(--g800);}
+.card-sub{font-size:11px;color:var(--g400);margin-top:2px;font-weight:400;}
+.card-body{padding:24px;}
+
+/* ══════════ FORM ELEMENTS ══════════ */
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px;}
+.form-row.single{grid-template-columns:1fr;}
+@media(max-width:500px){.form-row{grid-template-columns:1fr;}}
+.fg{display:flex;flex-direction:column;gap:6px;}
+label{
+  font-size:10px;font-weight:700;color:var(--g600);
+  letter-spacing:.07em;text-transform:uppercase;
+  display:flex;align-items:center;gap:6px;
+}
+.lbl-req{color:var(--s500);font-weight:800;}
+
+.input-wrap{position:relative;}
+.pfx{
+  position:absolute;left:12px;top:50%;transform:translateY(-50%);
+  font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:600;
+  color:var(--s600);pointer-events:none;z-index:1;
+}
+input[type="number"],select,input[type="text"]{
+  width:100%;background:var(--g50);border:1.5px solid var(--g200);
+  border-radius:var(--r-md);padding:11px 14px;
+  font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:500;
+  color:var(--g800);outline:none;transition:var(--t);
+  -webkit-appearance:none;appearance:none;
+}
+.has-pfx{padding-left:34px;}
+input:focus,select:focus{
+  border-color:var(--s400);background:var(--w);
+  box-shadow:var(--sh-glow);
+}
+input::placeholder{color:var(--g400);font-family:'Sora',sans-serif;font-size:12px;font-weight:400;}
+.sel-wrap{position:relative;}
+.sel-wrap::after{
+  content:'';position:absolute;right:12px;top:50%;transform:translateY(-50%);
+  width:0;height:0;border-left:5px solid transparent;
+  border-right:5px solid transparent;border-top:6px solid var(--s500);
+  pointer-events:none;
+}
+select option{background:var(--w);color:var(--g800);}
+.err-msg{font-size:10px;color:var(--red);font-weight:600;display:none;}
+.err-msg.show{display:block;}
+
+/* ══════════ TOGGLE ══════════ */
+.tog-group{display:flex;gap:8px;}
+.tog{
+  flex:1;padding:10px 14px;border-radius:var(--r-md);
+  border:1.5px solid var(--g200);background:var(--g50);
+  color:var(--g500);font-size:12px;font-weight:600;
+  cursor:pointer;transition:var(--t);text-align:center;
+  font-family:'Sora',sans-serif;user-select:none;
+}
+.tog:hover{border-color:var(--s300);color:var(--s600);background:var(--s50);}
+.tog.on{
+  background:linear-gradient(135deg,var(--s50),rgba(14,165,233,.08));
+  border-color:var(--s500);color:var(--s700);
+  box-shadow:0 2px 8px rgba(14,165,233,.15);
+}
+
+/* ══════════ SECTION INFO BOX ══════════ */
+.sec-info{
+  background:var(--s50);border:1px solid var(--s200);
+  border-radius:var(--r-lg);padding:14px 16px;margin-bottom:16px;
+  display:none;
+}
+.sec-info.show{display:block;}
+.sec-info-title{font-size:11px;font-weight:700;color:var(--s700);letter-spacing:.04em;margin-bottom:6px;}
+.sec-info-desc{font-size:11px;color:var(--s600);line-height:1.6;}
+.sec-rate-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px;}
+.sec-rate-item{
+  background:var(--w);border:1px solid var(--s200);border-radius:var(--r-sm);
+  padding:8px 10px;font-size:10px;
+}
+.sri-label{color:var(--g500);font-weight:500;margin-bottom:2px;}
+.sri-val{font-family:'JetBrains Mono',monospace;font-weight:700;color:var(--s700);font-size:13px;}
+
+/* ══════════ BUTTONS ══════════ */
+.btn-row{display:flex;gap:12px;margin-top:18px;}
+.btn{
+  flex:1;padding:13px 20px;border:none;border-radius:var(--r-md);
+  font-size:13px;font-weight:700;cursor:pointer;transition:var(--t);
+  font-family:'Sora',sans-serif;letter-spacing:.01em;
+  display:flex;align-items:center;justify-content:center;gap:7px;
+}
+.btn svg{width:15px;height:15px;}
+.btn-primary{
+  background:linear-gradient(135deg,var(--s500),var(--s700));
+  color:#fff;box-shadow:0 4px 16px rgba(14,165,233,.35);
+}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 7px 22px rgba(14,165,233,.45);}
+.btn-primary:active{transform:translateY(0);}
+.btn-ghost{background:var(--g100);color:var(--g600);border:1.5px solid var(--g200);}
+.btn-ghost:hover{background:var(--g200);color:var(--g800);}
+
+/* ══════════ RESULT PANEL ══════════ */
+#resultPanel{display:none;animation:riseIn .4s ease forwards;}
+@keyframes riseIn{from{opacity:0;transform:translateY(16px);}to{opacity:1;transform:translateY(0);}}
+
+.res-banner{
+  background:linear-gradient(135deg,var(--s800) 0%,var(--s700) 50%,var(--s600) 100%);
+  border-radius:var(--r-2xl);padding:26px 24px;margin-bottom:22px;
+  position:relative;overflow:hidden;box-shadow:var(--sh-lg);
+}
+.res-banner::after{
+  content:'₨';position:absolute;right:-10px;bottom:-18px;
+  font-family:'JetBrains Mono',monospace;font-size:130px;font-weight:700;
+  color:rgba(255,255,255,.04);pointer-events:none;line-height:1;
+}
+.res-meta{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:18px;}
+.res-badge{
+  display:inline-flex;align-items:center;gap:5px;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.22);
+  border-radius:100px;padding:3px 11px;font-size:9px;font-weight:700;
+  color:rgba(255,255,255,.9);letter-spacing:.06em;text-transform:uppercase;
+}
+.res-badge-grn{background:rgba(34,197,94,.2);border-color:rgba(34,197,94,.3);}
+.res-badge-red{background:rgba(239,68,68,.2);border-color:rgba(239,68,68,.3);}
+
+.res-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;}
+@media(max-width:480px){.res-grid{grid-template-columns:1fr;}}
+.res-item{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.16);
+  border-radius:var(--r-lg);padding:14px 16px;backdrop-filter:blur(4px);
+}
+.res-item.accent{background:rgba(255,255,255,.2);border-color:rgba(255,255,255,.28);}
+.res-item.grn{background:rgba(34,197,94,.15);border-color:rgba(34,197,94,.3);}
+.res-label{font-size:9px;font-weight:700;color:rgba(255,255,255,.6);letter-spacing:.07em;text-transform:uppercase;margin-bottom:4px;}
+.res-value{
+  font-family:'JetBrains Mono',monospace;
+  font-size:clamp(16px,2.5vw,22px);font-weight:700;color:#fff;
+}
+.res-item.accent .res-value{font-size:clamp(18px,3vw,26px);}
+.res-value.rate-val{font-size:28px;color:var(--s200);}
+.res-sub{font-size:9px;color:rgba(255,255,255,.5);margin-top:3px;}
+
+.eff-bar-wrap{margin-top:16px;}
+.eff-bar-top{display:flex;justify-content:space-between;font-size:10px;font-weight:600;color:rgba(255,255,255,.7);margin-bottom:5px;}
+.eff-bar{height:6px;background:rgba(255,255,255,.14);border-radius:100px;overflow:hidden;}
+.eff-fill{height:100%;border-radius:100px;background:linear-gradient(90deg,rgba(255,255,255,.35),rgba(255,255,255,.9));transition:width .9s cubic-bezier(.4,0,.2,1);}
+
+/* ══════════ SLAB TABLE ══════════ */
+.tbl-wrap{overflow-x:auto;margin:-4px 0 0;}
+table{width:100%;border-collapse:collapse;}
+thead tr{background:var(--s50);border-bottom:2px solid var(--s200);}
+th{padding:10px 14px;text-align:left;font-size:9px;font-weight:700;color:var(--s700);letter-spacing:.07em;text-transform:uppercase;}
+td{padding:11px 14px;font-size:11px;border-bottom:1px solid var(--g100);color:var(--g600);font-family:'JetBrains Mono',monospace;}
+td.desc{font-family:'Sora',sans-serif;font-size:12px;}
+tr:last-child td{border-bottom:none;}
+tr.tbl-active{background:var(--s50);}
+tr.tbl-active td{color:var(--s700);font-weight:600;}
+.tbl-badge{display:inline-block;padding:2px 8px;border-radius:100px;font-size:9px;font-weight:700;font-family:'Sora',sans-serif;}
+.tb-zero{background:var(--g100);color:var(--g500);}
+.tb-low{background:var(--grn-bg);color:var(--grn);}
+.tb-mid{background:var(--amb-bg);color:var(--amb);}
+.tb-high{background:var(--red-bg);color:var(--red);}
+.tb-active{background:var(--s100);color:var(--s700);}
+
+/* ══════════ HISTORY TABLE ══════════ */
+.history-empty{
+  text-align:center;padding:40px 20px;
+  color:var(--g400);font-size:13px;
+}
+.history-empty svg{width:40px;height:40px;margin:0 auto 12px;display:block;color:var(--g300);}
+.history-tbl th{background:var(--g50);color:var(--g600);}
+.history-row td{font-size:11px;}
+.history-row:hover{background:var(--s50);}
+.del-btn{
+  background:none;border:none;cursor:pointer;color:var(--g400);
+  padding:3px;border-radius:4px;transition:var(--t);display:inline-flex;align-items:center;
+}
+.del-btn:hover{color:var(--red);background:var(--red-bg);}
+
+/* ══════════ DISCLAIMER ══════════ */
+.disclaimer{
+  background:var(--s50);border:1px solid var(--s200);border-radius:var(--r-md);
+  padding:11px 14px;font-size:11px;color:var(--s700);line-height:1.6;
+  display:flex;gap:8px;align-items:flex-start;margin-top:8px;
+}
+.disclaimer svg{width:13px;height:13px;color:var(--s500);flex-shrink:0;margin-top:1px;}
+
+/* ══════════ SECTION DIVIDER ══════════ */
+.sec-div{display:flex;align-items:center;gap:12px;margin:24px 0 16px;}
+.sec-div span{font-size:10px;font-weight:700;color:var(--s600);text-transform:uppercase;letter-spacing:.08em;white-space:nowrap;}
+.sec-div::before,.sec-div::after{content:'';flex:1;height:1px;background:linear-gradient(90deg,transparent,var(--s300),transparent);}
+
+/* ══════════ RATE REFERENCE PANEL ══════════ */
+.rate-ref-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px;}
+.rate-ref-card{
+  background:var(--w);border:1px solid var(--g200);border-radius:var(--r-lg);
+  box-shadow:var(--sh-sm);overflow:hidden;transition:var(--t);
+}
+.rate-ref-card:hover{border-color:var(--s300);box-shadow:var(--sh-md);transform:translateY(-2px);}
+.rrc-head{
+  padding:10px 14px;font-size:11px;font-weight:700;color:var(--s700);
+  background:linear-gradient(90deg,var(--s50),var(--w));
+  border-bottom:1px solid var(--g100);
+  display:flex;align-items:center;gap:7px;
+}
+.rrc-head svg{width:13px;height:13px;}
+.rrc-body{padding:12px 14px;}
+.rrc-row{display:flex;justify-content:space-between;align-items:center;padding:5px 0;border-bottom:1px solid var(--g100);font-size:10px;}
+.rrc-row:last-child{border-bottom:none;padding-bottom:0;}
+.rrc-lbl{color:var(--g500);font-weight:500;}
+.rrc-val{font-family:'JetBrains Mono',monospace;font-weight:700;color:var(--s700);font-size:11px;}
+
+/* ══════════ FOOTER ══════════ */
+.page-footer{text-align:center;padding:0 16px 20px;font-size:11px;color:var(--g400);}
+.page-footer span{color:var(--s600);font-weight:700;}
+
+/* ══════════ ANIMATIONS ══════════ */
+.card{animation:cardIn .4s ease both;}
+@keyframes cardIn{from{opacity:0;transform:translateY(12px);}to{opacity:1;transform:translateY(0);}}
+</style>
+</head>
+<body>
+
+<!-- ══════════ HEADER ══════════ -->
+<div class="header">
+  <div class="header-inner">
+    <div class="logo-row">
+      <div class="logo-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+          <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+        </svg>
+      </div>
+      <div class="logo-info">
+        <div class="logo-name">Financia Solutions</div>
+        <div class="logo-tag">Tax &amp; Financial Advisory Division</div>
+      </div>
+    </div>
+    <div class="h-badge"><div class="h-badge-dot"></div>Pakistan Income Tax Ordinance 2001 · TY 2025–26</div>
+    <h1>Withholding Tax <span>Calculator System</span></h1>
+    <p class="header-sub">Rule-Based WHT Engine · All Sections · Company & AOP · ATL / Non-ATL<br>Finance Act 2025 — Section 149, 153, 155, 156, 231, 233, 236 & more</p>
+    <div class="header-pills">
+      <div class="h-pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Dynamic Rule Engine</div>
+      <div class="h-pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>10+ WHT Sections</div>
+      <div class="h-pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>ATL / Non-ATL Logic</div>
+      <div class="h-pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Transaction History</div>
+    </div>
+  </div>
+  <div class="header-wave"></div>
+</div>
+
+<!-- ══════════ APP ══════════ -->
+<div class="app">
+
+  <!-- TOP ROW: Calculator + Result -->
+  <div class="app-grid">
+
+    <!-- LEFT: Calculator Input -->
+    <div>
+      <div class="card">
+        <div class="card-head">
+          <div class="card-icon bg-sky">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 7h6M9 12h6M9 17h4"/></svg>
+          </div>
+          <div>
+            <div class="card-title">WHT Calculation Engine</div>
+            <div class="card-sub">Select section → rules auto-load → instant result</div>
+          </div>
+        </div>
+        <div class="card-body">
+
+          <!-- WHT Section -->
+          <div class="fg" style="margin-bottom:16px;">
+            <label>WHT Section <span class="lbl-req">*</span></label>
+            <div class="sel-wrap">
+              <select id="whtSection" onchange="onSectionChange()">
+                <option value="">— Select WHT Section —</option>
+                <optgroup label="Salary &amp; Employment">
+                  <option value="sec149">Sec. 149 — Salary (Employment Income)</option>
+                </optgroup>
+                <optgroup label="Payments to Non-Residents">
+                  <option value="sec152">Sec. 152 — Payments to Non-Residents</option>
+                </optgroup>
+                <optgroup label="Goods, Services &amp; Contracts">
+                  <option value="sec153_goods">Sec. 153(1)(a) — Sale of Goods</option>
+                  <option value="sec153_services">Sec. 153(1)(b) — Rendering of Services</option>
+                  <option value="sec153_contracts">Sec. 153(1)(c) — Execution of Contracts</option>
+                </optgroup>
+                <optgroup label="Rent">
+                  <option value="sec155">Sec. 155 — Rent of Immovable Property</option>
+                </optgroup>
+                <optgroup label="Prize &amp; Winnings">
+                  <option value="sec156">Sec. 156 — Prize &amp; Winnings</option>
+                </optgroup>
+                <optgroup label="Petroleum">
+                  <option value="sec156a">Sec. 156A — Petroleum Products</option>
+                </optgroup>
+                <optgroup label="Banking &amp; Finance">
+                  <option value="sec231a">Sec. 231A — Cash Withdrawal from Banks</option>
+                  <option value="sec231aa">Sec. 231AA — Advance Tax on Banking Transactions</option>
+                  <option value="sec233">Sec. 233 — Brokerage &amp; Commission</option>
+                </optgroup>
+                <optgroup label="Motor Vehicle &amp; Travel">
+                  <option value="sec234">Sec. 234 — Tax on Motor Vehicles</option>
+                  <option value="sec236">Sec. 236 — Tax on Purchase of Air Tickets</option>
+                </optgroup>
+                <optgroup label="Property Transactions">
+                  <option value="sec236c">Sec. 236C — Advance Tax on Sale of Immovable Property</option>
+                  <option value="sec236k">Sec. 236K — Advance Tax on Purchase of Immovable Property</option>
+                </optgroup>
+                <optgroup label="Imports &amp; Exports">
+                  <option value="sec148">Sec. 148 — Imports</option>
+                </optgroup>
+              </select>
+            </div>
+            <span class="err-msg" id="errSection">Please select a WHT section.</span>
+          </div>
+
+          <!-- Section Info Box -->
+          <div class="sec-info" id="secInfoBox">
+            <div class="sec-info-title" id="secInfoTitle">—</div>
+            <div class="sec-info-desc" id="secInfoDesc">—</div>
+            <div class="sec-rate-grid" id="secRateGrid"></div>
+          </div>
+
+          <!-- Entity Type + Filer Status -->
+          <div class="form-row">
+            <div class="fg">
+              <label>Entity Type <span class="lbl-req">*</span></label>
+              <div class="tog-group">
+                <div class="tog on" data-g="entity" data-v="company" onclick="setTog(this,'entity')">🏢 Company</div>
+                <div class="tog" data-g="entity" data-v="aop" onclick="setTog(this,'entity')">👥 AOP</div>
+              </div>
+            </div>
+            <div class="fg">
+              <label>Filer Status <span class="lbl-req">*</span></label>
+              <div class="tog-group">
+                <div class="tog on" data-g="filer" data-v="atl" onclick="setTog(this,'filer')">✅ ATL</div>
+                <div class="tog" data-g="filer" data-v="nonatl" onclick="setTog(this,'filer')">❌ Non-ATL</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Amount + Description -->
+          <div class="form-row">
+            <div class="fg">
+              <label>Gross Amount (PKR) — <span id="amtBasisLabel" style="color:var(--s600);font-weight:800;text-transform:none;letter-spacing:0;">Annual</span> <span class="lbl-req">*</span></label>
+              <div class="input-wrap">
+                <span class="pfx">₨</span>
+                <input type="number" id="grossAmt" class="has-pfx" placeholder="e.g. 1,200,000 (annual)" min="0" oninput="onAmountChange()"/>
+              </div>
+              <span class="err-msg" id="errAmt">Enter a valid positive amount.</span>
+            </div>
+            <div class="fg">
+              <label>Narration / Ref <span style="color:var(--g400);font-size:9px;font-weight:500;text-transform:none;letter-spacing:0;">(optional)</span></label>
+              <input type="text" id="narration" placeholder="Invoice ref, party name…"/>
+            </div>
+          </div>
+
+          <!-- Tax Exemption -->
+          <div class="form-row">
+            <div class="fg">
+              <label>
+                <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                Tax Exemption Amount (PKR)
+                <span style="color:var(--g400);font-size:9px;font-weight:500;text-transform:none;letter-spacing:0;">(optional)</span>
+              </label>
+              <div class="input-wrap">
+                <span class="pfx">₨</span>
+                <input type="number" id="exemptAmt" class="has-pfx" placeholder="e.g. 50,000" min="0" oninput="onAmountChange()"/>
+              </div>
+          <span class="err-msg" id="errExempt" style="color:var(--amb);">Exemption cannot exceed gross amount.</span>
+            </div>
+            <div class="fg">
+              <label>
+                <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+                Amount Is (Input Basis)
+              </label>
+              <div class="tog-group" style="gap:6px;">
+                <div class="tog" data-g="freq" data-v="monthly"   onclick="setFreq(this)" style="font-size:11px;padding:9px 8px;">📅 Monthly</div>
+                <div class="tog" data-g="freq" data-v="quarterly" onclick="setFreq(this)" style="font-size:11px;padding:9px 8px;">🗓️ Quarterly</div>
+                <div class="tog on" data-g="freq" data-v="annual" onclick="setFreq(this)" style="font-size:11px;padding:9px 8px;">📆 Annual</div>
+              </div>
+              <div id="freqHint" style="font-size:10px;color:var(--s600);margin-top:5px;font-weight:500;">
+                💡 Enter your <strong>annual</strong> amount — result shows all periods
+              </div>
+            </div>
+          </div>
+          <!-- Exemption Info -->
+          <div id="exemptInfoBox" style="display:none;background:rgba(34,197,94,.07);border:1px solid rgba(34,197,94,.25);border-radius:var(--r-md);padding:10px 14px;font-size:11px;color:#15803d;margin-bottom:8px;display:none;align-items:center;gap:8px;">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="flex-shrink:0;"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            <span id="exemptInfoText">—</span>
+          </div>
+
+          <div class="disclaimer">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+            WHT is deducted at source by the payer. Rates are per Finance Act 2025. Non-ATL rates are <strong>doubled</strong> unless otherwise specified per the section.
+          </div>
+
+          <div class="btn-row">
+            <button class="btn btn-primary" onclick="calculate()">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M9 7H6a2 2 0 00-2 2v9a2 2 0 002 2h9a2 2 0 002-2v-3M9 7l5.586-5.586A2 2 0 0116 1h1a2 2 0 012 2v1a2 2 0 01-.586 1.414L13 11M9 7l4 4"/></svg>
+              Calculate WHT
+            </button>
+            <button class="btn btn-ghost" onclick="saveToHistory()">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M19 21H5a2 2 0 01-2-2V5a2 2 0 012-2h11l5 5v11a2 2 0 01-2 2z"/><polyline points="17 21 17 13 7 13 7 21"/><polyline points="7 3 7 8 15 8"/></svg>
+              Save
+            </button>
+            <button class="btn btn-ghost" onclick="resetForm()">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M3 12a9 9 0 109-9M3 3v6h6"/></svg>
+              Reset
+            </button>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT: Result Panel -->
+    <div>
+      <div id="resultPanel">
+        <div class="res-banner">
+          <div class="res-meta">
+            <span class="res-badge" id="rSection">—</span>
+            <span class="res-badge" id="rEntity">—</span>
+            <span class="res-badge" id="rFiler">—</span>
+          </div>
+          <div class="res-grid">
+            <div class="res-item accent">
+              <div class="res-label" id="rGrossLabel">Annual Gross</div>
+              <div class="res-value" id="rGross">—</div>
+              <div class="res-sub" id="rGrossSub">As entered</div>
+            </div>
+            <div class="res-item accent" style="display:flex;flex-direction:column;justify-content:center;align-items:center;">
+              <div class="res-label">WHT Rate</div>
+              <div class="res-value rate-val" id="rRate">—%</div>
+              <div class="res-sub" id="rRateSub">Applied rate</div>
+            </div>
+            <div class="res-item" style="background:rgba(239,68,68,.15);border-color:rgba(239,68,68,.3);">
+              <div class="res-label" id="rWHTLabel">Annual WHT</div>
+              <div class="res-value" id="rWHT" style="color:#fca5a5;">—</div>
+              <div class="res-sub">Tax withheld at source</div>
+            </div>
+            <div class="res-item grn">
+              <div class="res-label" id="rNetLabel">Annual Net</div>
+              <div class="res-value" id="rNet">—</div>
+              <div class="res-sub">Amount after WHT</div>
+            </div>
+          </div>
+          <div class="eff-bar-wrap">
+            <div class="eff-bar-top"><span>WHT Burden</span><span id="rRatePct">0%</span></div>
+            <div class="eff-bar"><div class="eff-fill" id="rBar" style="width:0%"></div></div>
+          </div>
+        </div>
+
+        <!-- Exemption Summary (shown when exemption is applied) -->
+        <div class="card" id="exemptCard" style="display:none;margin-bottom:0;">
+          <div class="card-head">
+            <div class="card-icon bg-grn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <div>
+              <div class="card-title">Tax Exemption Applied</div>
+              <div class="card-sub" id="exemptCardNote">Tax calculated on net taxable amount</div>
+            </div>
+          </div>
+          <div class="card-body" style="padding:16px 24px;">
+            <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:12px;">
+              <div style="background:var(--g50);border:1px solid var(--g200);border-radius:var(--r-md);padding:12px 14px;">
+                <div style="font-size:9px;font-weight:700;color:var(--g500);text-transform:uppercase;letter-spacing:.07em;margin-bottom:4px;">Gross Amount</div>
+                <div id="exGross" style="font-family:'JetBrains Mono',monospace;font-size:14px;font-weight:700;color:var(--g800);">—</div>
+              </div>
+              <div style="background:rgba(34,197,94,.07);border:1px solid rgba(34,197,94,.25);border-radius:var(--r-md);padding:12px 14px;">
+                <div style="font-size:9px;font-weight:700;color:#15803d;text-transform:uppercase;letter-spacing:.07em;margin-bottom:4px;">Exempt Amount</div>
+                <div id="exExempt" style="font-family:'JetBrains Mono',monospace;font-size:14px;font-weight:700;color:#16a34a;">—</div>
+              </div>
+              <div style="background:var(--s50);border:1px solid var(--s200);border-radius:var(--r-md);padding:12px 14px;">
+                <div style="font-size:9px;font-weight:700;color:var(--s700);text-transform:uppercase;letter-spacing:.07em;margin-bottom:4px;">Taxable Amount</div>
+                <div id="exTaxable" style="font-family:'JetBrains Mono',monospace;font-size:14px;font-weight:700;color:var(--s800);">—</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Periodic Breakdown -->
+        <div class="card" id="periodicCard" style="display:none;margin-bottom:0;">
+          <div class="card-head">
+            <div class="card-icon bg-amb">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+            </div>
+            <div>
+              <div class="card-title">Monthly / Quarterly / Annual Breakdown</div>
+              <div class="card-sub" id="periodicNote">Based on entered amount</div>
+            </div>
+          </div>
+          <div class="tbl-wrap">
+            <table>
+              <thead><tr>
+                <th>Period</th>
+                <th>Gross Amount</th>
+                <th id="phExemptHead" style="display:none;">Exempt</th>
+                <th id="phTaxableHead" style="display:none;">Taxable</th>
+                <th>WHT Deducted</th>
+                <th>Net Payable</th>
+              </tr></thead>
+              <tbody id="periodicBody"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Slab breakdown (shown for progressive sections) -->
+        <div class="card" id="slabCard" style="display:none;">
+          <div class="card-head">
+            <div class="card-icon bg-sky">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+            </div>
+            <div>
+              <div class="card-title">Slab-Wise Breakdown</div>
+              <div class="card-sub" id="slabNote">—</div>
+            </div>
+          </div>
+          <div class="tbl-wrap">
+            <table>
+              <thead><tr>
+                <th>#</th><th>Slab Range</th><th>Rate</th>
+                <th>Taxable</th><th>Tax</th><th>Status</th>
+              </tr></thead>
+              <tbody id="slabBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- Placeholder when no calculation yet -->
+      <div id="noResult" class="card">
+        <div class="card-body" style="text-align:center;padding:50px 20px;">
+          <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="color:var(--g300);margin:0 auto 16px;display:block;">
+            <rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 7h6M9 12h6M9 17h4"/>
+          </svg>
+          <div style="font-size:14px;font-weight:600;color:var(--g500);">Select a section and enter an amount</div>
+          <div style="font-size:12px;color:var(--g400);margin-top:6px;">Your WHT calculation will appear here</div>
+        </div>
+      </div>
+    </div>
+
+  </div><!-- /app-grid -->
+
+  <!-- TRANSACTION HISTORY -->
+  <div class="card">
+    <div class="card-head">
+      <div class="card-icon bg-grn">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+      </div>
+      <div style="flex:1;">
+        <div class="card-title">Transaction History</div>
+        <div class="card-sub">Saved WHT calculations — click Save after each calculation</div>
+      </div>
+      <button class="btn btn-ghost" style="flex:0;padding:7px 14px;font-size:11px;" onclick="clearHistory()">
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="3 6 5 6 21 6"/><path d="M19 6l-1 14H6L5 6"/><path d="M10 11v6M14 11v6"/></svg>
+        Clear All
+      </button>
+    </div>
+    <div id="historyContainer" class="tbl-wrap">
+      <div class="history-empty" id="histEmpty">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+        No saved transactions yet. Calculate and click Save.
+      </div>
+      <table id="historyTbl" class="history-tbl" style="display:none;">
+        <thead><tr>
+          <th>#</th><th>Date</th><th>Section</th><th>Entity</th><th>Filer</th>
+          <th>Narration</th><th>Gross (PKR)</th><th>Rate %</th>
+          <th>WHT (PKR)</th><th>Net (PKR)</th><th>Del</th>
+        </tr></thead>
+        <tbody id="historyBody"></tbody>
+        <tfoot>
+          <tr id="histFooter" style="background:var(--s50);">
+            <td colspan="6" style="font-size:11px;font-weight:700;color:var(--s700);font-family:'Sora',sans-serif;padding:10px 14px;text-align:right;">TOTALS</td>
+            <td id="hfGross" style="font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;color:var(--s700);padding:10px 14px;"></td>
+            <td></td>
+            <td id="hfWHT"   style="font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;color:var(--red);padding:10px 14px;"></td>
+            <td id="hfNet"   style="font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;color:var(--grn);padding:10px 14px;"></td>
+            <td></td>
+          </tr>
+        </tfoot>
+      </table>
+    </div>
+  </div>
+
+  <!-- RATE REFERENCE PANEL -->
+  <div class="sec-div"><span>Quick Rate Reference — All Sections TY 2025–26</span></div>
+  <div class="rate-ref-grid" id="rateRefGrid"></div>
+
+  <div class="disclaimer" style="margin-top:16px;">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+    All rates are per Finance Act 2025 / Income Tax Ordinance 2001. For professional use only. Non-ATL rates are generally doubled unless specifically stated. Always verify against the latest FBR notifications. Consult a qualified tax practitioner for complex transactions.
+  </div>
+
+</div><!-- /app -->
+
+<div class="page-footer">
+  © <span>Financia Solutions</span> — Tax &amp; Financial Advisory Division &nbsp;·&nbsp;
+  WHT Calculator System TY 2025–26 &nbsp;·&nbsp; Income Tax Ordinance 2001 &nbsp;·&nbsp; For Professional Use Only
+</div>
+
+<!-- ══════════════════════════════════════════════════════════════
+     TAX RULE ENGINE — CONFIG-BASED
+     To update rates: edit WHT_RULES object only.
+     UI logic reads from this config automatically.
+══════════════════════════════════════════════════════════════ -->
+<script>
+/*
+╔══════════════════════════════════════════════════════════════════╗
+║   FINANCIA SOLUTIONS — WHT RULE ENGINE                          ║
+║   Tax Year: 2025–26  |  Finance Act 2025                        ║
+║   Income Tax Ordinance 2001                                     ║
+║                                                                  ║
+║   HOW TO UPDATE FOR FUTURE TAX YEARS:                           ║
+║   1. Open WHT_RULES object below                                ║
+║   2. Find the section key (e.g. "sec153_goods")                 ║
+║   3. Update: rates.company.atl / rates.company.nonatl           ║
+║              rates.aop.atl     / rates.aop.nonatl               ║
+║   4. For progressive sections update the slabs[] array          ║
+║   5. Update TAX_YEAR constant at bottom                         ║
+╚══════════════════════════════════════════════════════════════════╝
+
+RULE SCHEMA PER SECTION:
+{
+  label:    string          — Display name
+  section:  string          — Section number reference
+  law:      string          — Legal reference text
+  desc:     string          — Plain-English description
+  type:     "flat"|"progressive"|"flat_slab"
+  nature:   "advance_adjustable"|"final"|"minimum"
+  payer:    string          — Who deducts
+  payee:    string          — From whom deducted
+  rates: {
+    company: { atl: number (%), nonatl: number (%) },
+    aop:     { atl: number (%), nonatl: number (%) }
+  },
+  slabs:    [...] | null    — For progressive sections only
+  notes:    string          — Special rules
+}
+*/
+
+const TAX_YEAR = "2025–26";
+
+const WHT_RULES = {
+
+  /* ── Sec 149 — Salary ─────────────────────────────────────────── */
+  "sec149": {
+    label: "Salary (Sec. 149)",
+    section: "Section 149",
+    law: "Section 149, ITO 2001 — Finance Act 2025",
+    desc: "WHT on salary income. Deducted by employer monthly. Progressive slabs apply. Non-ATL: double the computed tax.",
+    type: "progressive",
+    nature: "advance_adjustable",
+    payer: "Employer",
+    payee: "Employee",
+    /* Salary slabs are annualized then divided by 12 for monthly */
+    slabs: [
+      { min:0,       max:600000,    rate:0,    fixed:0,      label:"Up to 600,000" },
+      { min:600000,  max:1200000,   rate:0.01, fixed:0,      label:"600,001 – 1,200,000" },
+      { min:1200000, max:2200000,   rate:0.11, fixed:6000,   label:"1,200,001 – 2,200,000" },
+      { min:2200000, max:3200000,   rate:0.23, fixed:116000, label:"2,200,001 – 3,200,000" },
+      { min:3200000, max:4100000,   rate:0.30, fixed:346000, label:"3,200,001 – 4,100,000" },
+      { min:4100000, max:null,      rate:0.35, fixed:616000, label:"Above 4,100,000" },
+    ],
+    rates: { company:{atl:null,nonatl:null}, aop:{atl:null,nonatl:null} },
+    notes: "Salary slabs applied on annual income. Monthly deduction = annual tax ÷ 12. Non-ATL: ×2 on computed tax.",
+  },
+
+  /* ── Sec 152 — Non-Residents ───────────────────────────────────── */
+  "sec152": {
+    label: "Non-Residents (Sec. 152)",
+    section: "Section 152",
+    law: "Section 152, ITO 2001",
+    desc: "WHT on payments to non-residents — royalties, technical fees, dividends, etc. Generally 15% or as per DTAA.",
+    type: "flat",
+    nature: "final",
+    payer: "Resident payer",
+    payee: "Non-resident",
+    rates: { company:{atl:15,nonatl:30}, aop:{atl:15,nonatl:30} },
+    slabs: null,
+    notes: "Double Taxation Agreements may reduce the rate. Verify applicable DTAA treaty.",
+  },
+
+  /* ── Sec 153(1)(a) — Goods ─────────────────────────────────────── */
+  "sec153_goods": {
+    label: "Goods (Sec. 153(1)(a))",
+    section: "Section 153(1)(a)",
+    law: "Section 153(1)(a), ITO 2001 — Finance Act 2025",
+    desc: "WHT on sale of goods. Deducted by prescribed persons (companies, filers above threshold) at time of payment.",
+    type: "flat",
+    nature: "advance_adjustable",
+    payer: "Prescribed persons / companies",
+    payee: "Goods supplier",
+    rates: { company:{atl:4,nonatl:8}, aop:{atl:4.5,nonatl:9} },
+    slabs: null,
+    notes: "Not deductible below PKR 75,000 per transaction (PKR 250,000 annual threshold for non-prescribed).",
+  },
+
+  /* ── Sec 153(1)(b) — Services ──────────────────────────────────── */
+  "sec153_services": {
+    label: "Services (Sec. 153(1)(b))",
+    section: "Section 153(1)(b)",
+    law: "Section 153(1)(b), ITO 2001 — Finance Act 2025",
+    desc: "WHT on rendering of services. Applies to transport, IT services, manpower supply, security services, etc.",
+    type: "flat",
+    nature: "advance_adjustable",
+    payer: "Prescribed persons",
+    payee: "Service provider",
+    rates: { company:{atl:8,nonatl:16}, aop:{atl:10,nonatl:20} },
+    slabs: null,
+    notes: "IT services: 1% (ATL). Transport services: 2% (ATL). Manpower supply: 2% (ATL). Standard rate applies for other services.",
+  },
+
+  /* ── Sec 153(1)(c) — Contracts ─────────────────────────────────── */
+  "sec153_contracts": {
+    label: "Contracts (Sec. 153(1)(c))",
+    section: "Section 153(1)(c)",
+    law: "Section 153(1)(c), ITO 2001 — Finance Act 2025",
+    desc: "WHT on execution of contracts (construction, sports persons, sportsmen). Deducted on contract payment.",
+    type: "flat",
+    nature: "advance_adjustable",
+    payer: "Prescribed persons",
+    payee: "Contractor / Sports person",
+    rates: { company:{atl:7,nonatl:14}, aop:{atl:7.5,nonatl:15} },
+    slabs: null,
+    notes: "Construction contracts may have reduced rates. Sportsmen: 10% flat final tax.",
+  },
+
+  /* ── Sec 155 — Rent ────────────────────────────────────────────── */
+  "sec155": {
+    label: "Rent (Sec. 155)",
+    section: "Section 155",
+    law: "Section 155, ITO 2001 — Finance Act 2025",
+    desc: "WHT on rent of immovable property. Progressive slabs for Individual/AOP. Flat rate for company landlord.",
+    type: "progressive",
+    nature: "advance_adjustable",
+    payer: "Tenant (prescribed persons)",
+    payee: "Landlord",
+    slabs: [
+      { min:0,       max:300000,   rate:0,    fixed:0,      label:"Up to 300,000" },
+      { min:300000,  max:600000,   rate:0.05, fixed:0,      label:"300,001 – 600,000" },
+      { min:600000,  max:2000000,  rate:0.10, fixed:15000,  label:"600,001 – 2,000,000" },
+      { min:2000000, max:null,     rate:0.25, fixed:155000, label:"Above 2,000,000" },
+    ],
+    rates: { company:{atl:15,nonatl:30}, aop:{atl:null,nonatl:null} },
+    notes: "AOP: Progressive slabs apply. Company (Landlord): 15% ATL / 30% Non-ATL flat. Non-filer penalty: 2× tax.",
+  },
+
+  /* ── Sec 156 — Prize & Winnings ────────────────────────────────── */
+  "sec156": {
+    label: "Prize & Winnings (Sec. 156)",
+    section: "Section 156",
+    law: "Section 156, ITO 2001",
+    desc: "WHT on prize bonds, lottery, quiz prizes, and other winnings. This is a FINAL tax.",
+    type: "flat",
+    nature: "final",
+    payer: "Prize-giving organization",
+    payee: "Prize winner",
+    rates: { company:{atl:25,nonatl:25}, aop:{atl:25,nonatl:25} },
+    slabs: null,
+    notes: "25% flat — FINAL TAX. Same for all filer statuses. No credit available.",
+  },
+
+  /* ── Sec 156A — Petroleum ──────────────────────────────────────── */
+  "sec156a": {
+    label: "Petroleum Products (Sec. 156A)",
+    section: "Section 156A",
+    law: "Section 156A, ITO 2001",
+    desc: "WHT on sale of petroleum products to petrol pump operators and distributors.",
+    type: "flat",
+    nature: "final",
+    payer: "Oil Marketing Company",
+    payee: "Petrol pump operator / distributor",
+    rates: { company:{atl:12,nonatl:15}, aop:{atl:12,nonatl:15} },
+    slabs: null,
+    notes: "Final tax for petrol pump operators. Reduced rate for companies.",
+  },
+
+  /* ── Sec 231A — Cash Withdrawal ────────────────────────────────── */
+  "sec231a": {
+    label: "Cash Withdrawal (Sec. 231A)",
+    section: "Section 231A",
+    law: "Section 231A, ITO 2001 — Finance Act 2025",
+    desc: "Advance tax on cash withdrawals exceeding PKR 50,000 per day from banks. Deducted by the bank.",
+    type: "flat",
+    nature: "advance_adjustable",
+    payer: "Bank / Financial Institution",
+    payee: "Account holder",
+    rates: { company:{atl:0.6,nonatl:1}, aop:{atl:0.6,nonatl:1} },
+    slabs: null,
+    notes: "Threshold: PKR 50,000 per day. ATL: 0.6% | Non-ATL: 1%. Adjustable against annual liability.",
+  },
+
+  /* ── Sec 231AA — Banking Transactions ─────────────────────────── */
+  "sec231aa": {
+    label: "Banking Transactions (Sec. 231AA)",
+    section: "Section 231AA",
+    law: "Section 231AA, ITO 2001",
+    desc: "Advance tax on certain banking transactions — non-cash banking instruments for non-ATL persons.",
+    type: "flat",
+    nature: "advance_adjustable",
+    payer: "Bank",
+    payee: "Account holder (Non-ATL only)",
+    rates: { company:{atl:0,nonatl:0.6}, aop:{atl:0,nonatl:0.6} },
+    slabs: null,
+    notes: "ATL persons: EXEMPT (0%). Non-ATL: 0.6% on transactions above PKR 25,000 via banking instruments.",
+  },
+
+  /* ── Sec 233 — Brokerage & Commission ─────────────────────────── */
+  "sec233": {
+    label: "Brokerage & Commission (Sec. 233)",
+    section: "Section 233",
+    law: "Section 233, ITO 2001",
+    desc: "WHT on brokerage commission, advertising agents, and life insurance agents. Deducted by principal.",
+    type: "flat",
+    nature: "advance_adjustable",
+    payer: "Principal / Company",
+    payee: "Broker / Agent",
+    rates: { company:{atl:12,nonatl:24}, aop:{atl:12,nonatl:24} },
+    slabs: null,
+    notes: "Advertising agency commission: 10%. Life insurance agent: 8%. Standard brokerage: 12%.",
+  },
+
+  /* ── Sec 234 — Motor Vehicles ──────────────────────────────────── */
+  "sec234": {
+    label: "Motor Vehicles (Sec. 234)",
+    section: "Section 234",
+    law: "Section 234, ITO 2001",
+    desc: "Advance tax on registration and transfer of motor vehicles. Fixed amounts per engine capacity.",
+    type: "flat",
+    nature: "advance_adjustable",
+    payer: "Registering authority / Seller",
+    payee: "Vehicle owner / Buyer",
+    rates: { company:{atl:1,nonatl:2}, aop:{atl:1,nonatl:2} },
+    slabs: null,
+    notes: "Actual amounts vary by engine CC. Use % of vehicle value as approximation. Fixed slabs per SRO.",
+  },
+
+  /* ── Sec 236 — Air Tickets ─────────────────────────────────────── */
+  "sec236": {
+    label: "Air Tickets (Sec. 236)",
+    section: "Section 236",
+    law: "Section 236, ITO 2001",
+    desc: "Advance tax on purchase of domestic and international air tickets deducted by airlines.",
+    type: "flat",
+    nature: "advance_adjustable",
+    payer: "Airline / Travel Agent",
+    payee: "Passenger",
+    rates: { company:{atl:5,nonatl:5}, aop:{atl:5,nonatl:5} },
+    slabs: null,
+    notes: "Domestic: 5% of ticket value. International Business/First class: higher rates apply. Economy same.",
+  },
+
+  /* ── Sec 236C — Sale of Property ──────────────────────────────── */
+  "sec236c": {
+    label: "Sale of Property (Sec. 236C)",
+    section: "Section 236C",
+    law: "Section 236C, ITO 2001 — Finance Act 2025",
+    desc: "Advance tax on sale / transfer of immovable property. Deducted by the Registrar at time of registration.",
+    type: "flat",
+    nature: "advance_adjustable",
+    payer: "Registrar (collecting authority)",
+    payee: "Seller / Transferor",
+    rates: { company:{atl:3,nonatl:6}, aop:{atl:3,nonatl:6} },
+    slabs: null,
+    notes: "Based on consideration value or FBR-notified value, whichever is higher. Filing requirement critical.",
+  },
+
+  /* ── Sec 236K — Purchase of Property ──────────────────────────── */
+  "sec236k": {
+    label: "Purchase of Property (Sec. 236K)",
+    section: "Section 236K",
+    law: "Section 236K, ITO 2001 — Finance Act 2025",
+    desc: "Advance tax on purchase of immovable property. Collected by Registrar from buyer at time of registration.",
+    type: "flat",
+    nature: "advance_adjustable",
+    payer: "Registrar (collecting authority)",
+    payee: "Buyer / Purchaser",
+    rates: { company:{atl:3,nonatl:6}, aop:{atl:3,nonatl:6} },
+    slabs: null,
+    notes: "Based on consideration value or FBR value. Different from 236C — this is on the buyer side.",
+  },
+
+  /* ── Sec 148 — Imports ─────────────────────────────────────────── */
+  "sec148": {
+    label: "Imports (Sec. 148)",
+    section: "Section 148",
+    law: "Section 148, ITO 2001",
+    desc: "Advance tax on import of goods. Collected by Customs at time of clearance on C&F value.",
+    type: "flat",
+    nature: "advance_adjustable",
+    payer: "Customs / Collector of Customs",
+    payee: "Importer",
+    rates: { company:{atl:5.5,nonatl:8}, aop:{atl:5.5,nonatl:8} },
+    slabs: null,
+    notes: "Rates vary by type of goods. Industrial raw materials: lower rates. Consumer goods: standard. Luxury: higher.",
+  },
+};
+
+/* ══════════════════════════════════════════════════════════════
+   STATE & HELPERS
+══════════════════════════════════════════════════════════════ */
+let state = { entity:'company', filer:'atl', freq:'annual' };
+let history = [];
+let lastResult = null;
+
+const fmt = (n, dp=2) => n == null ? '—' :
+  '₨ ' + (+n).toLocaleString('en-PK',{minimumFractionDigits:dp,maximumFractionDigits:dp});
+
+const fmtN = (n, dp=2) => n == null ? '—' :
+  (+n).toLocaleString('en-PK',{minimumFractionDigits:dp,maximumFractionDigits:dp});
+
+const fmtPct = (r) => r == null ? '—' : (+r).toFixed(2)+'%';
+
+/* Multiplier to convert input amount → annual */
+function toAnnualFactor() {
+  return state.freq === 'monthly' ? 12 : state.freq === 'quarterly' ? 4 : 1;
+}
+
+/* Label for the input period */
+function freqLabel(cap=false) {
+  const m = {monthly:'monthly',quarterly:'quarterly',annual:'annual'};
+  const l = m[state.freq] || 'annual';
+  return cap ? l.charAt(0).toUpperCase()+l.slice(1) : l;
+}
+
+/* ══════════════════════════════════════════════════════════════
+   TAX CALCULATION ENGINE
+══════════════════════════════════════════════════════════════ */
+function computeWHT(rule, grossAmt, entity, filerStatus) {
+  const r = rule.rates[entity];
+  let whtAmt, rate, slabDetails = null;
+
+  if (rule.type === 'progressive') {
+    // Progressive slab — for Salary, Rent(AOP)
+    if (rule.section === 'Section 155' && entity === 'company') {
+      // Company landlord → flat rate
+      rate = (filerStatus === 'atl') ? r.atl : r.nonatl;
+      whtAmt = grossAmt * rate / 100;
+    } else {
+      // AOP/Individual progressive
+      const prog = calcSlabs(grossAmt, rule.slabs);
+      let baseTax = prog.total;
+      if (filerStatus === 'nonatl') baseTax *= 2;
+      whtAmt = baseTax;
+      rate = grossAmt > 0 ? (whtAmt / grossAmt) * 100 : 0;
+      slabDetails = prog.rows;
+    }
+  } else {
+    // Flat rate
+    rate = (filerStatus === 'atl') ? r.atl : r.nonatl;
+    whtAmt = grossAmt * rate / 100;
+  }
+
+  const netAmt = grossAmt - whtAmt;
+  return { grossAmt, whtAmt, netAmt, rate, slabDetails };
+}
+
+function calcSlabs(amount, slabs) {
+  let total = 0;
+  const rows = [];
+  for (const s of slabs) {
+    const mx = s.max === null ? Infinity : s.max;
+    if (amount <= s.min) { rows.push({s, taxable:0, tax:0, reached:false}); continue; }
+    const taxable = Math.min(amount, mx) - s.min;
+    const tax     = taxable * s.rate;
+    total += tax;
+    rows.push({ s, taxable, tax, reached:true, partial: amount < mx });
+  }
+  return { total, rows };
+}
+
+/* ══════════════════════════════════════════════════════════════
+   UI — SECTION CHANGE
+══════════════════════════════════════════════════════════════ */
+function onSectionChange() {
+  const key  = document.getElementById('whtSection').value;
+  const box  = document.getElementById('secInfoBox');
+  if (!key) { box.classList.remove('show'); return; }
+  const rule = WHT_RULES[key];
+  if (!rule) return;
+
+  box.classList.add('show');
+  document.getElementById('secInfoTitle').textContent = `${rule.section} — ${rule.law}`;
+  document.getElementById('secInfoDesc').textContent  = rule.desc;
+
+  // Rate grid
+  const rg = document.getElementById('secRateGrid');
+  const r  = rule.rates;
+  const items = rule.type === 'progressive' && rule.slabs && !(rule.section==='Section 155') ? [
+    {l:'Type',v:'Progressive Slabs'},
+    {l:'Non-ATL',v:'×2 of computed tax'},
+    {l:'Nature',v:rule.nature.replace(/_/g,' ')},
+    {l:'Payer',v:rule.payer},
+  ] : [
+    {l:'Company ATL',    v: r.company.atl    != null ? r.company.atl+'%'    : 'Slab-wise'},
+    {l:'Company Non-ATL',v: r.company.nonatl != null ? r.company.nonatl+'%' : 'Slab × 2'},
+    {l:'AOP ATL',        v: r.aop.atl        != null ? r.aop.atl+'%'        : 'Slab-wise'},
+    {l:'AOP Non-ATL',    v: r.aop.nonatl     != null ? r.aop.nonatl+'%'     : 'Slab × 2'},
+  ];
+  rg.innerHTML = items.map(i=>
+    `<div class="sec-rate-item"><div class="sri-label">${i.l}</div><div class="sri-val">${i.v}</div></div>`
+  ).join('');
+
+  // Auto-recalculate if amount present
+  const amt = parseFloat(document.getElementById('grossAmt').value);
+  if (amt > 0) calculate(true);
+}
+
+function onAmountChange() {
+  const key = document.getElementById('whtSection').value;
+  if (key) calculate(true);
+}
+
+/* ══════════════════════════════════════════════════════════════
+   UI — FREQUENCY TOGGLE
+══════════════════════════════════════════════════════════════ */
+function setFreq(el) {
+  document.querySelectorAll('[data-g="freq"]').forEach(t=>t.classList.remove('on'));
+  el.classList.add('on');
+  state.freq = el.dataset.v;
+  const hints = {
+    monthly:   '💡 Enter your <strong>monthly</strong> salary/amount — e.g. ₨ 100,000 for a 100K/month salary',
+    quarterly: '💡 Enter your <strong>quarterly</strong> amount — e.g. ₨ 300,000 for 100K/month',
+    annual:    '💡 Enter your <strong>annual</strong> amount — e.g. ₨ 1,200,000 for a 100K/month salary',
+  };
+  document.getElementById('freqHint').innerHTML = hints[state.freq];
+  const labels = {monthly:'Monthly', quarterly:'Quarterly', annual:'Annual'};
+  document.getElementById('amtBasisLabel').textContent = labels[state.freq];
+  const placeholders = {
+    monthly:   'e.g. 100,000 (monthly)',
+    quarterly: 'e.g. 300,000 (quarterly)',
+    annual:    'e.g. 1,200,000 (annual)',
+  };
+  document.getElementById('grossAmt').placeholder = placeholders[state.freq];
+  onAmountChange();
+}
+
+/* ══════════════════════════════════════════════════════════════
+   UI — TOGGLE
+══════════════════════════════════════════════════════════════ */
+function setTog(el, group) {
+  document.querySelectorAll(`[data-g="${group}"]`).forEach(t=>t.classList.remove('on'));
+  el.classList.add('on');
+  state[group] = el.dataset.v;
+  onSectionChange();
+}
+
+/* ══════════════════════════════════════════════════════════════
+   UI — VALIDATE
+══════════════════════════════════════════════════════════════ */
+function validate() {
+  const key = document.getElementById('whtSection').value;
+  const amt = parseFloat(document.getElementById('grossAmt').value);
+  const exemptRaw = document.getElementById('exemptAmt').value;
+  const exempt = exemptRaw ? parseFloat(exemptRaw) : 0;
+  let ok = true;
+  document.getElementById('errSection').classList.toggle('show',!key); if(!key) ok=false;
+  const bad = !document.getElementById('grossAmt').value||isNaN(amt)||amt<=0;
+  document.getElementById('errAmt').classList.toggle('show',bad); if(bad) ok=false;
+  // Exemption check: per-period exempt should not exceed per-period gross
+  const badEx = exemptRaw && !isNaN(exempt) && exempt > 0 && exempt >= amt;
+  document.getElementById('errExempt').classList.toggle('show', !!badEx); if(badEx) ok=false;
+  return ok;
+}
+
+/* ══════════════════════════════════════════════════════════════
+   MAIN CALCULATE
+   KEY RULE: For progressive tax (Salary/Rent), ALWAYS annualise
+   the input first, compute tax on annual amount, then divide
+   back for monthly/quarterly display. Never just multiply WHT.
+══════════════════════════════════════════════════════════════ */
+function calculate(silent=false) {
+  if (!silent && !validate()) return;
+  const key  = document.getElementById('whtSection').value;
+  const inputAmt = parseFloat(document.getElementById('grossAmt').value);
+  if (!key || !inputAmt || inputAmt<=0) return;
+
+  const rule      = WHT_RULES[key];
+  const factor    = toAnnualFactor();   // 12 if monthly, 4 if quarterly, 1 if annual
+
+  // ── Always work in ANNUAL figures for tax calculation ──
+  const annualGross   = inputAmt * factor;
+
+  const exemptRaw     = document.getElementById('exemptAmt').value;
+  // Exemption: user enters per same period as input
+  const exemptPerPeriod = (exemptRaw && parseFloat(exemptRaw) > 0) ? parseFloat(exemptRaw) : 0;
+  const annualExempt  = exemptPerPeriod * factor;
+  const annualTaxable = Math.max(0, annualGross - annualExempt);
+
+  // Compute WHT on ANNUAL taxable amount (correct for progressive slabs)
+  const result = computeWHT(rule, annualTaxable, state.entity, state.filer);
+  const annualWHT = result.whtAmt;
+  const annualNet = annualGross - annualWHT;
+  const effectiveRate = result.rate; // already computed correctly
+
+  // ── Per-period figures (divide annual back) ──
+  const periodGross   = annualGross   / factor;
+  const periodExempt  = annualExempt  / factor;
+  const periodTaxable = annualTaxable / factor;
+  const periodWHT     = annualWHT     / factor;
+  const periodNet     = annualNet     / factor;
+
+  const fl = freqLabel(true);
+
+  lastResult = { key, rule,
+    result: { ...result, grossAmt: annualGross, whtAmt: annualWHT, netAmt: annualNet },
+    entity: state.entity, filer: state.filer,
+    narration: document.getElementById('narration').value,
+    annualGross, annualWHT, annualNet,
+    periodGross, periodWHT, periodNet,
+  };
+
+  // Badges
+  document.getElementById('rSection').textContent = rule.section;
+  document.getElementById('rEntity').textContent  = state.entity==='company'?'🏢 Company':'👥 AOP';
+  const fb = document.getElementById('rFiler');
+  fb.textContent = state.filer==='atl'?'✅ ATL':'❌ Non-ATL';
+  fb.className   = 'res-badge '+(state.filer==='nonatl'?'res-badge-red':'res-badge-grn');
+
+  // Banner always shows the ENTERED period values
+  document.getElementById('rGrossLabel').textContent = `${fl} Gross`;
+  document.getElementById('rGrossSub').textContent   = `As entered (${state.freq})`;
+  document.getElementById('rWHTLabel').textContent   = `${fl} WHT`;
+  document.getElementById('rNetLabel').textContent   = `${fl} Net`;
+
+  document.getElementById('rGross').textContent  = fmt(periodGross);
+  document.getElementById('rWHT').textContent    = fmt(periodWHT);
+  document.getElementById('rNet').textContent    = fmt(periodNet);
+  document.getElementById('rRate').textContent   = fmtPct(effectiveRate);
+  document.getElementById('rRatePct').textContent= fmtPct(effectiveRate);
+  document.getElementById('rRateSub').textContent= rule.nature.replace(/_/g,' ').replace(/\b\w/g,c=>c.toUpperCase());
+
+  // Bar
+  setTimeout(()=>{
+    document.getElementById('rBar').style.width = Math.min(effectiveRate/50*100,100).toFixed(1)+'%';
+  },100);
+
+  // ── Exemption Card ──
+  const exemptCard = document.getElementById('exemptCard');
+  if (exemptPerPeriod > 0) {
+    exemptCard.style.display = 'block';
+    document.getElementById('exGross').textContent   = fmt(periodGross);
+    document.getElementById('exExempt').textContent  = fmt(periodExempt);
+    document.getElementById('exTaxable').textContent = fmt(periodTaxable);
+    document.getElementById('exemptCardNote').textContent =
+      `${fl} — Exempt: ${fmt(periodExempt)} · Taxable: ${fmt(periodTaxable)}`;
+  } else {
+    exemptCard.style.display = 'none';
+  }
+
+  // ── Periodic Breakdown ──
+  renderPeriodicBreakdown(annualGross, annualExempt, annualTaxable, annualWHT, annualNet, exemptPerPeriod > 0);
+
+  // ── Slab breakdown (always on annual) ──
+  const slabCard = document.getElementById('slabCard');
+  if (result.slabDetails && result.slabDetails.length>0) {
+    slabCard.style.display='block';
+    renderSlabs(result.slabDetails, rule, state.filer);
+  } else {
+    slabCard.style.display='none';
+  }
+
+  // Show result
+  document.getElementById('resultPanel').style.display='block';
+  document.getElementById('noResult').style.display='none';
+  if (!silent) {
+    document.getElementById('resultPanel').style.animation='none';
+    document.getElementById('resultPanel').offsetHeight;
+    document.getElementById('resultPanel').style.animation='';
+    setTimeout(()=>document.getElementById('resultPanel').scrollIntoView({behavior:'smooth',block:'nearest'}),80);
+  }
+}
+
+/* ══════════════════════════════════════════════════════════════
+   PERIODIC BREAKDOWN
+   Receives ANNUAL figures. Divides correctly for each period.
+   The INPUT period row is highlighted with a badge.
+══════════════════════════════════════════════════════════════ */
+function renderPeriodicBreakdown(annualGross, annualExempt, annualTaxable, annualWHT, annualNet, hasExempt) {
+  const card  = document.getElementById('periodicCard');
+  const tbody = document.getElementById('periodicBody');
+  const note  = document.getElementById('periodicNote');
+
+  const freqLabelMap = {monthly:'Monthly Input',quarterly:'Quarterly Input',annual:'Annual Input'};
+  note.textContent = `${freqLabelMap[state.freq]} — tax always calculated on annualised amount, then divided`;
+
+  const periods = [
+    { label:'📅 Monthly',   divisor:12, key:'monthly'   },
+    { label:'🗓️ Quarterly', divisor:4,  key:'quarterly'  },
+    { label:'📆 Annual',    divisor:1,  key:'annual'     },
+  ];
+
+  const exemptHead  = document.getElementById('phExemptHead');
+  const taxableHead = document.getElementById('phTaxableHead');
+  exemptHead.style.display  = hasExempt ? '' : 'none';
+  taxableHead.style.display = hasExempt ? '' : 'none';
+
+  tbody.innerHTML = '';
+  periods.forEach(p => {
+    const g = annualGross   / p.divisor;
+    const e = annualExempt  / p.divisor;
+    const t = annualTaxable / p.divisor;
+    const w = annualWHT     / p.divisor;
+    const n = annualNet     / p.divisor;
+    const isInput = p.key === state.freq;
+    const tr = document.createElement('tr');
+    if (isInput) tr.style.cssText = 'background:var(--s50);';
+    const badge = isInput
+      ? ' <span style="background:var(--s500);color:#fff;padding:1px 7px;border-radius:100px;font-size:9px;font-weight:700;margin-left:5px;">YOUR INPUT</span>'
+      : '';
+    let cols = `<td style="font-family:'Sora',sans-serif;font-size:12px;font-weight:${isInput?'700':'500'};">${p.label}${badge}</td>
+      <td style="font-weight:${isInput?'700':'400'};">${fmt(g)}</td>`;
+    if (hasExempt) {
+      cols += `<td style="color:#16a34a;font-weight:${isInput?'700':'400'};">${fmt(e)}</td>
+               <td style="color:var(--s700);font-weight:${isInput?'700':'400'};">${fmt(t)}</td>`;
+    }
+    cols += `<td style="color:var(--red);font-weight:700;">${fmt(w)}</td>
+             <td style="color:var(--grn);font-weight:700;">${fmt(n)}</td>`;
+    tr.innerHTML = cols;
+    tbody.appendChild(tr);
+  });
+
+  card.style.display = 'block';
+}
+
+/* ══════════════════════════════════════════════════════════════
+   RENDER SLAB TABLE
+══════════════════════════════════════════════════════════════ */
+function renderSlabs(rows, rule, filerStat) {
+  const nf = filerStat==='nonatl';
+  document.getElementById('slabNote').textContent =
+    `${rule.section} · ${nf?'Non-ATL (×2)':'ATL'} · Progressive`;
+
+  const tbody=document.getElementById('slabBody'); tbody.innerHTML='';
+  const dotMap=['tb-zero','tb-low','tb-mid','tb-high'];
+  let grand=0;
+
+  rows.forEach((d,i)=>{
+    const {s,taxable,tax,reached,partial}=d;
+    const slabTax=nf?tax*2:tax; grand+=slabTax;
+    const maxL=s.max?'₨ '+s.max.toLocaleString('en-PK'):'∞';
+    const minL='₨ '+s.min.toLocaleString('en-PK');
+    const rL=(s.rate*100).toFixed(1)+'%';
+    let st=!reached?`<span class="tbl-badge tb-zero">Not Reached</span>`:
+      partial?`<span class="tbl-badge tb-active">▶ Active</span>`:
+      `<span class="tbl-badge tb-low">✔ Full</span>`;
+    const tr=document.createElement('tr');
+    if(partial) tr.classList.add('tbl-active');
+    tr.innerHTML=`<td>${i+1}</td>
+      <td class="desc">${s.label}</td>
+      <td>${rL}</td>
+      <td>${reached?'₨ '+taxable.toLocaleString('en-PK',{minimumFractionDigits:2,maximumFractionDigits:2}):'—'}</td>
+      <td>${reached?fmt(slabTax):'—'}${nf&&reached?'<span style="font-size:9px;color:var(--red);margin-left:3px;">(×2)</span>':''}</td>
+      <td>${st}</td>`;
+    tbody.appendChild(tr);
+  });
+
+  const tr2=document.createElement('tr');
+  tr2.style.cssText='background:var(--s50);';
+  tr2.innerHTML=`<td colspan="4" style="text-align:right;font-size:10px;font-weight:700;color:var(--s800);font-family:'Sora',sans-serif;letter-spacing:.04em;text-transform:uppercase;">Total WHT</td>
+    <td style="font-family:'JetBrains Mono',monospace;font-weight:700;color:var(--s800);">${fmt(grand)}</td><td></td>`;
+  tbody.appendChild(tr2);
+}
+
+/* ══════════════════════════════════════════════════════════════
+   HISTORY
+══════════════════════════════════════════════════════════════ */
+function saveToHistory() {
+  if (!lastResult) { alert('Please calculate first.'); return; }
+  const {key,rule,result,entity,filer,narration}=lastResult;
+  const rec={
+    id:Date.now(), date:new Date().toLocaleDateString('en-PK'),
+    sectionKey:key, sectionLabel:rule.section,
+    entity, filer, narration,
+    gross:result.grossAmt, rate:result.rate,
+    wht:result.whtAmt, net:result.netAmt,
+  };
+  history.push(rec);
+  renderHistory();
+}
+
+function deleteHistory(id) {
+  history=history.filter(r=>r.id!==id);
+  renderHistory();
+}
+
+function clearHistory() {
+  if(history.length===0) return;
+  if(confirm('Clear all saved transactions?')){ history=[]; renderHistory(); }
+}
+
+function renderHistory() {
+  const empty=document.getElementById('histEmpty');
+  const tbl  =document.getElementById('historyTbl');
+  const tbody=document.getElementById('historyBody');
+
+  if(history.length===0){
+    empty.style.display='block'; tbl.style.display='none'; return;
+  }
+  empty.style.display='none'; tbl.style.display='table';
+  tbody.innerHTML='';
+
+  let tGross=0,tWHT=0,tNet=0;
+  history.forEach((r,i)=>{
+    tGross+=r.gross; tWHT+=r.wht; tNet+=r.net;
+    const tr=document.createElement('tr');
+    tr.className='history-row';
+    tr.innerHTML=`
+      <td style="font-size:10px;color:var(--g500);font-family:'JetBrains Mono',monospace;">${i+1}</td>
+      <td style="font-size:10px;color:var(--g500);">${r.date}</td>
+      <td><span style="background:var(--s100);color:var(--s700);padding:2px 7px;border-radius:100px;font-size:9px;font-weight:700;">${r.sectionLabel}</span></td>
+      <td style="font-size:10px;">${r.entity==='company'?'🏢 Co.':'👥 AOP'}</td>
+      <td><span style="background:${r.filer==='atl'?'var(--grn-bg)':'var(--red-bg)'};color:${r.filer==='atl'?'var(--grn)':'var(--red)'};padding:2px 7px;border-radius:100px;font-size:9px;font-weight:700;">${r.filer.toUpperCase()}</span></td>
+      <td style="font-size:10px;color:var(--g600);max-width:120px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;" title="${r.narration||''}">${r.narration||'—'}</td>
+      <td style="font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:600;color:var(--g700);">${fmtN(r.gross)}</td>
+      <td style="font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;color:var(--s700);">${fmtPct(r.rate)}</td>
+      <td style="font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;color:var(--red);">${fmtN(r.wht)}</td>
+      <td style="font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;color:var(--grn);">${fmtN(r.net)}</td>
+      <td><button class="del-btn" onclick="deleteHistory(${r.id})" title="Delete">
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="3 6 5 6 21 6"/><path d="M19 6l-1 14H6L5 6"/></svg>
+      </button></td>
+    `;
+    tbody.appendChild(tr);
+  });
+
+  document.getElementById('hfGross').textContent=fmtN(tGross);
+  document.getElementById('hfWHT').textContent=fmtN(tWHT);
+  document.getElementById('hfNet').textContent=fmtN(tNet);
+}
+
+/* ══════════════════════════════════════════════════════════════
+   RATE REFERENCE PANEL
+══════════════════════════════════════════════════════════════ */
+function renderRateRef() {
+  const grid=document.getElementById('rateRefGrid');
+  grid.innerHTML='';
+  Object.entries(WHT_RULES).forEach(([key,rule])=>{
+    const r=rule.rates;
+    const isProgressive=rule.type==='progressive'&&!(rule.section==='Section 155');
+    const rows=isProgressive?[
+      {l:'Type',v:'Progressive'},
+      {l:'Non-ATL',v:'2× tax'},
+    ]:[
+      {l:'Co. ATL',   v:r.company.atl   !=null?r.company.atl+'%':'Slab'},
+      {l:'Co. Non-ATL',v:r.company.nonatl!=null?r.company.nonatl+'%':'2× Slab'},
+      {l:'AOP ATL',   v:r.aop.atl       !=null?r.aop.atl+'%':'Slab'},
+      {l:'AOP N-ATL', v:r.aop.nonatl    !=null?r.aop.nonatl+'%':'2× Slab'},
+    ];
+    const natBadge={
+      'advance_adjustable':'<span style="background:var(--s100);color:var(--s700);padding:1px 6px;border-radius:100px;font-size:8px;font-weight:700;">Adjustable</span>',
+      'final':'<span style="background:var(--amb-bg);color:var(--amb);padding:1px 6px;border-radius:100px;font-size:8px;font-weight:700;">Final Tax</span>',
+      'minimum':'<span style="background:var(--prp-bg);color:var(--prp);padding:1px 6px;border-radius:100px;font-size:8px;font-weight:700;">Minimum</span>',
+    }[rule.nature]||'';
+
+    const card=document.createElement('div');
+    card.className='rate-ref-card';
+    card.innerHTML=`
+      <div class="rrc-head" onclick="document.getElementById('whtSection').value='${key}';onSectionChange();" style="cursor:pointer;">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 7h6M9 12h6M9 17h4"/></svg>
+        <span>${rule.section}</span>${natBadge}
+      </div>
+      <div class="rrc-body">
+        ${rows.map(r2=>`<div class="rrc-row"><span class="rrc-lbl">${r2.l}</span><span class="rrc-val">${r2.v}</span></div>`).join('')}
+      </div>
+    `;
+    grid.appendChild(card);
+  });
+}
+
+/* ══════════════════════════════════════════════════════════════
+   RESET
+══════════════════════════════════════════════════════════════ */
+function resetForm() {
+  document.getElementById('whtSection').value='';
+  document.getElementById('grossAmt').value='';
+  document.getElementById('exemptAmt').value='';
+  document.getElementById('narration').value='';
+  // Reset frequency to annual
+  state.freq = 'annual';
+  document.querySelectorAll('[data-g="freq"]').forEach(t=>t.classList.remove('on'));
+  document.querySelector('[data-g="freq"][data-v="annual"]').classList.add('on');
+  document.getElementById('freqHint').innerHTML = '💡 Enter your <strong>annual</strong> amount — e.g. ₨ 1,200,000 for a 100K/month salary';
+  document.getElementById('amtBasisLabel').textContent = 'Annual';
+  document.getElementById('grossAmt').placeholder = 'e.g. 1,200,000 (annual)';
+  document.getElementById('errSection').classList.remove('show');
+  document.getElementById('errAmt').classList.remove('show');
+  document.getElementById('errExempt').classList.remove('show');
+  document.getElementById('secInfoBox').classList.remove('show');
+  document.getElementById('resultPanel').style.display='none';
+  document.getElementById('noResult').style.display='block';
+  document.getElementById('rBar').style.width='0%';
+  document.getElementById('exemptCard').style.display='none';
+  document.getElementById('periodicCard').style.display='none';
+  lastResult=null;
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+
+/* ══════════════════════════════════════════════════════════════
+   INIT
+══════════════════════════════════════════════════════════════ */
+document.addEventListener('keydown',e=>{if(e.key==='Enter') calculate();});
+renderRateRef();
+</script>
+</body>
+</html>
